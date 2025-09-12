@@ -1,2 +1,2 @@
 # micro-bit
-AI destroyer on micro:bit
+Games for micro-bit
